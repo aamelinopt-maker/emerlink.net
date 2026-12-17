@@ -383,7 +383,7 @@ html:has(.gt-current-lang[data-gt-lang="ar"]) .fbc-page .fbc-wrap .fbc-items li 
 }
 
 .product-panel {
-  border-radius: 12px;
+  border-radius: var(--site-radius);
   background: #fff;
   overflow: hidden;
 }
@@ -484,7 +484,7 @@ html:has(.gt-current-lang[data-gt-lang="ar"]) .fbc-page .fbc-wrap .fbc-items li 
 }
 
 .product-gallery__arrow:hover,
-.product-gallery__arrow:focus-visible { border-color: #fe5000; color: #fe5000; outline: none; }
+.product-gallery__arrow:focus-visible { border-color: #fe5000; color: #fe5000; outline: 2px solid var(--site-accent); outline-offset: 3px; }
 
 .product-gallery__thumbs { display: flex; justify-content: center; gap: 8px; }
 
@@ -509,8 +509,8 @@ html:has(.gt-current-lang[data-gt-lang="ar"]) .fbc-page .fbc-wrap .fbc-items li 
   color: #fe5000;
   font-family: montserrat_bold, Montserrat, sans-serif;
   font-size: 12px;
-  letter-spacing: .06em;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .product-summary h2 {
@@ -588,7 +588,7 @@ html:has(.gt-current-lang[data-gt-lang="ar"]) .fbc-page .fbc-wrap .fbc-items li 
 }
 
 .product-price-info:hover,
-.product-price-info:focus-visible { background: #fe5000; color: #fff; outline: none; }
+.product-price-info:focus-visible { background: #fe5000; color: #fff; outline: 2px solid var(--site-accent); outline-offset: 3px; }
 
 .product-price-popover {
   position: absolute;
@@ -659,18 +659,18 @@ html:has(.gt-current-lang[data-gt-lang="ar"]) .fbc-page .fbc-wrap .fbc-items li 
 
 .product-section {
   display: block;
-  margin-top: 26px;
+  margin-top: 24px;
 }
 
-.product-section__content { padding: 38px; }
+.product-section__content { padding: var(--site-panel-padding); }
 .product-section__content h2,
 .product-section__content h3 {
   font-family: Montserrat, sans-serif;
   font-weight: 400;
 }
-.product-section__content h2 { margin: 8px 0 17px; font-size: 30px; line-height: 1.25; }
+.product-section__content h2 { margin: 0 0 24px; font-size: 30px; line-height: 1.25; }
 .product-section__content p { max-width: 1000px; font-family: Montserrat, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.6; }
-.product-section__content h3 { margin: 26px 0 12px; font-size: 22px; line-height: 1.3; }
+.product-section__content h3 { margin: 24px 0 12px; font-size: 22px; line-height: 1.3; }
 
 .product-tech-table {
   width: 100%;
@@ -776,7 +776,7 @@ html:has(.gt-current-lang[data-gt-lang="ar"]) .fbc-page .fbc-wrap .fbc-items li 
 .product-quiz-link__text { text-decoration: underline; text-underline-offset: 3px; }
 .product-quiz-link:hover { color: #c94100; }
 .product-quiz-link span { font-size: 19px; line-height: 1; transition: transform .16s ease; }
-.product-quiz-link:hover span { transform: translateX(3px); }
+.product-quiz-link:hover span[aria-hidden="true"] { transform: translateX(2px); }
 
 .product-sticky-bar {
   position: fixed;

@@ -24,7 +24,7 @@
   stickyBar.innerHTML = `
     <div class="product-sticky-bar__product">
       <img class="product-sticky-bar__image" src="../../../assets/4726c5c76d805bb4ea60.webp" alt="Emerlink Encoder Mini">
-      <div><span class="product-sticky-bar__name">Emerlink Encoder Mini</span><span class="product-sticky-bar__meta">Портативный видеоэнкодер/декодер</span></div>
+      <div><span class="product-sticky-bar__name" title="Emerlink Encoder Mini">Emerlink Encoder Mini</span><span class="product-sticky-bar__meta">Портативный видеоэнкодер/декодер</span></div>
     </div>
     <a class="button primary lowercase " href="#tz2-quiz-modal"><span>Запросить стоимость</span></a>`;
   document.body.append(stickyBar);

@@ -3,7 +3,7 @@
 <div class="header-main" id="masthead">
 <div class="header-inner flex-row container logo-left medium-logo-center" role="navigation">
 <div class="flex-col logo" id="logo">
-<a href="{{home}}" rel="home" title="Emerlink - Собственная линейка оборудования. Разработка ПО с уникальным функционалом. Полный спектр задач по проектированию и интеграции.">
+<a aria-label="Emerlink — главная" href="{{home}}" rel="home" title="Emerlink - Собственная линейка оборудования. Разработка ПО с уникальным функционалом. Полный спектр задач по проектированию и интеграции.">
 <img alt="Emerlink" class="header_logo header-logo" height="187" src="{{assets}}/85c660baf09e6e2355ba.svg" width="1587"/><img alt="Emerlink" class="header-logo-dark" height="187" src="{{assets}}/85c660baf09e6e2355ba.svg" width="1587"/></a>
 </div>
 <div class="flex-col show-for-medium flex-left">
@@ -12,7 +12,7 @@
 </div>
 <div class="flex-col hide-for-medium flex-left flex-grow">
 <ul class="header-nav header-nav-main nav nav-left nav-uppercase">
-<li class="html custom html_topbar_left"><div class="mega-menu-wrap" id="mega-menu-wrap-primary"><div class="mega-menu-toggle"><div class="mega-toggle-blocks-left"><div class="mega-toggle-block mega-menu-toggle-animated-block mega-toggle-block-1" id="mega-toggle-block-1"><button aria-controls="mega-menu-primary" aria-expanded="false" aria-haspopup="true" aria-label="Toggle Menu" class="mega-toggle-animated mega-toggle-animated-slider" type="button">
+<li class="html custom html_topbar_left"><div class="mega-menu-wrap" id="mega-menu-wrap-primary"><div class="mega-menu-toggle"><div class="mega-toggle-blocks-left"><div class="mega-toggle-block mega-menu-toggle-animated-block mega-toggle-block-1" id="mega-toggle-block-1"><button aria-controls="mega-menu-primary" aria-expanded="false" aria-haspopup="true" aria-label="Открыть меню" class="mega-toggle-animated mega-toggle-animated-slider" type="button">
 <span class="mega-toggle-animated-box">
 <span class="mega-toggle-animated-inner"></span>
 </span>
@@ -94,7 +94,7 @@
 </li> </ul>
 </li> </ul>
 </li></ul>
-</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3480" id="mega-menu-item-3480"><a class="mega-menu-link" href="https://emerlink.net/solutions/">Решения</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3479" id="mega-menu-item-3479"><a class="mega-menu-link" href="https://emerlink.net/support/">Поддержка</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4345" id="mega-menu-item-4345"><a class="mega-menu-link" href="https://emerlink.net/reviews/">Отзывы</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3478" id="mega-menu-item-3478"><a class="mega-menu-link" href="https://emerlink.net/contacts/">Контакты</a></li></ul><button aria-controls="mega-menu-primary" aria-label="Close" class="mega-close"></button></div></li><li class="html custom html_topbar_right">
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3480" id="mega-menu-item-3480"><a class="mega-menu-link" href="https://emerlink.net/solutions/">Решения</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3479" id="mega-menu-item-3479"><a class="mega-menu-link" href="https://emerlink.net/support/">Поддержка</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4345" id="mega-menu-item-4345"><a class="mega-menu-link" href="https://emerlink.net/reviews/">Отзывы</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3478" id="mega-menu-item-3478"><a class="mega-menu-link" href="https://emerlink.net/contacts/">Контакты</a></li></ul><button aria-controls="mega-menu-primary" aria-label="Закрыть меню" class="mega-close"></button></div></li><li class="html custom html_topbar_right">
 </li> </ul>
 </div>
 <div class="flex-col hide-for-medium flex-right">
@@ -119,7 +119,7 @@
 <ul class="mobile-nav nav nav-right">
 <li class="html custom html_topbar_right">
 </li><li class="nav-icon has-icon">
-<a aria-controls="main-menu" aria-expanded="false" aria-label="Menu" class="is-small" data-bg="main-menu-overlay" data-color="" data-open="#main-menu" data-pos="right" href="#main-menu">
+<a aria-controls="main-menu" aria-expanded="false" aria-label="Открыть меню" class="is-small" data-bg="main-menu-overlay" data-color="" data-open="#main-menu" data-pos="right" href="#main-menu">
 <i class="icon-menu"></i>
 </a>
 </li>

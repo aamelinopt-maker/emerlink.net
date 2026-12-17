@@ -14,3 +14,31 @@ if (headerWrapper) {
   headerObserver.observe(headerWrapper);
   updateHeaderHeight();
 }
+
+// Keep native carousels, but respect the visitor's motion preference.
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+const motionSliders = [...document.querySelectorAll('.slider[data-flickity-options]')].map(element => {
+  const options = JSON.parse(element.dataset.flickityOptions);
+  return { element, options };
+});
+const motionVideos = [...document.querySelectorAll('video[autoplay]')];
+const updateMotion = () => {
+  motionSliders.forEach(({ element, options }) => {
+    const autoPlay = motionPreference.matches ? false : options.autoPlay;
+    element.dataset.flickityOptions = JSON.stringify({ ...options, autoPlay });
+    const slider = window.jQuery?.data(element, 'flickity');
+    if (slider) {
+      slider.options.autoPlay = autoPlay;
+      if (autoPlay) slider.playPlayer();
+      else slider.stopPlayer();
+    }
+  });
+  motionVideos.forEach(video => {
+    video.autoplay = !motionPreference.matches;
+    if (motionPreference.matches) video.pause();
+    else video.play().catch(() => {});
+  });
+};
+updateMotion();
+document.addEventListener('DOMContentLoaded', updateMotion, { once: true });
+motionPreference.addEventListener('change', updateMotion);

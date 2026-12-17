@@ -5,7 +5,7 @@
 <a href="https://emerlink.net/about/">О нас</a><br/>
 <a href="{{privacy}}">Политика обработки<br/> персональных данных</a><br/><br/>
 <font color="white" face="manrope-bold" size="3">Является членом ассоциации:</font><br/>
-<a href="{{home}}" target="_blank"> <img alt="АТРП" src="{{assets}}/0c661af7d8f3cc835a90.webp"/>
+<a aria-label="АТРП" href="{{home}}" target="_blank"> <img alt="АТРП" src="{{assets}}/0c661af7d8f3cc835a90.webp"/>
 </a></div></div><div class="widget_text col pb-0 widget widget_custom_html" id="custom_html-4"><div class="textwidget custom-html-widget"><font color="white" face="manrope-bold" size="5">Продукты </font><br/><br/>
 <a href="https://emerlink.net/products/">Оборудование Эмерлинк</a><br/>
 <a href="https://emerlink.net/professionalsoftware/">ПО Эмерлинк</a><br/>
@@ -14,13 +14,13 @@
 <font color="white">
 ООО «ЭМЕРЛИНК» <br/>ИНН 7730104245<br/><br/>
 125167, г.Москва,<br/> Ленинградский проспект, 36с40<br/>
-<img height="40" src="{{assets}}/ec53901c6cac8a6055a2.png" width="40"/><a href="mailto:info@emerlink.net">info@emerlink.net</a><br/>
-<img height="45" src="{{assets}}/3684eb79ad2f120d7bf0.png" width="45"/><a href="tel:+74996851322">+7 (499) 685-13-22</a>
+<img alt="" height="40" src="{{assets}}/ec53901c6cac8a6055a2.png" width="40"/><a href="mailto:info@emerlink.net">info@emerlink.net</a><br/>
+<img alt="" height="45" src="{{assets}}/3684eb79ad2f120d7bf0.png" width="45"/><a href="tel:+74996851322">+7 (499) 685-13-22</a>
 </font>
 <br/><br/>
 <font color="white" face="manrope-bold" size="4">Мы в социальных сетях<br/>
-<a href="https://rutube.ru/channel/47589089/"><img alt="Наш rutube канал" height="40" src="{{assets}}/be83e7a4ada1941d37c6.webp" width="40"/></a>
-<a href="https://t.me/atrpassociation"><img alt="Наш Телеграм канал" height="40" src="{{assets}}/2281b1232b708ee829a5.webp" width="40"/></a>
+<a aria-label="Наш rutube канал" href="https://rutube.ru/channel/47589089/"><img alt="Наш rutube канал" height="40" src="{{assets}}/be83e7a4ada1941d37c6.webp" width="40"/></a>
+<a aria-label="Наш Телеграм канал" href="https://t.me/atrpassociation"><img alt="Наш Телеграм канал" height="40" src="{{assets}}/2281b1232b708ee829a5.webp" width="40"/></a>
 </font></div></div> </div>
 </div>
 <div class="absolute-footer dark medium-text-center text-center">
