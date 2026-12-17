@@ -189,7 +189,7 @@ body.tz2-quiz-open { overflow: hidden; }
 .tz2-quiz__actions button { min-height: 48px; margin: 0; padding: 10px 24px; border: 2px solid var(--site-accent); border-radius: var(--site-control-radius); background: var(--site-accent); color: #fff; font: 14px/1.35 montserrat_bold, Montserrat, Arial, sans-serif; text-transform: none; }
 .tz2-quiz__actions button:hover { border-color: var(--site-accent-hover); background: var(--site-accent-hover); }
 .tz2-quiz__actions .tz2-quiz__back { border-color: #777; background: #fff; color: #444; }
-.tz2-quiz__submit { margin-left: auto !important; }
+.tz2-quiz__next, .tz2-quiz__submit { margin-left: auto !important; }
 .tz2-quiz__success { text-align: center; }
 .tz2-quiz__success-icon { display: grid; place-items: center; width: 54px; height: 54px; margin: 0 auto 13px; border-radius: 50%; background: var(--site-accent); color: #fff; font-size: 30px; }
 .tz2-quiz__success p { max-width: 540px; margin: 11px auto; color: var(--site-muted); font-size: 15px; line-height: 1.5; }
