@@ -16,13 +16,34 @@ results=[]
 with sync_playwright() as p:
  browser=p.chromium.launch()
  for name,path in [('home','emerlink.net/'),('product','карточка товара/products/emerlink-encoder-mini/')]:
-  for w in [390,1440]:
+  for w in [390,1024,1440]:
    page=browser.new_page(viewport={'width':w,'height':1000});errors=[];failed=[];external=[]
    page.on('pageerror',lambda e:errors.append(str(e)))
    page.on('response',lambda r:failed.append([r.status,r.url]) if r.status>=400 else None)
    page.route('https://**/*',lambda route:(external.append(route.request.url),route.abort())[1])
    page.goto(base_url+quote(path),wait_until='networkidle')
    page.evaluate('document.querySelectorAll("img").forEach(i=>i.loading="eager")');page.wait_for_timeout(800)
+   # Check the restored theme settings and locally loaded icon fonts.
+   header = page.locator('#header').bounding_box()
+   assert abs(header['height'] - (125 if w == 390 else 104)) < 1
+   assert abs(header['width'] - w) < 1
+   assert page.locator('#logo .header-logo').is_visible()
+   assert page.locator('.footer-1').evaluate("el => getComputedStyle(el).backgroundColor") == 'rgb(43, 43, 43)'
+   page.evaluate("document.fonts.load('16px dashicons')")
+   assert page.evaluate("document.fonts.check('16px fl-icons') && document.fonts.check('16px dashicons')")
+   if w == 390:
+    page.locator('a[data-open="#main-menu"]').click()
+    page.wait_for_selector('.mfp-ready #main-menu')
+    assert page.locator('.mfp-ready #main-menu').is_visible()
+    page.keyboard.press('Escape')
+    page.wait_for_selector('.mfp-wrap', state='detached')
+   elif w == 1440:
+    page.locator('#mega-menu-item-3481 > a').hover()
+    page.wait_for_selector('#mega-sub-menu-3481', state='visible')
+    page.mouse.move(10, 200)
+   page.evaluate('window.scrollTo(0, 700)')
+   page.locator('#wpfront-scroll-top-container').click()
+   page.wait_for_function('() => window.scrollY === 0')
    assert page.locator('h1').count()==1
    assert not page.evaluate('document.documentElement.scrollWidth>innerWidth')
    if name=='product':
@@ -43,4 +64,4 @@ with sync_playwright() as p:
    page.close()
  browser.close()
 server.shutdown()
-print("Все проверки пройдены: 2 страницы × 2 размера экрана.")
+print("Все проверки пройдены: 2 страницы × 3 размера экрана.")

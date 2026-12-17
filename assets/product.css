@@ -2431,8 +2431,7 @@ html.product-detail-loading #content { opacity: 0; }
   .product-layout__main > .product-related--consultation { margin-top: 16px; }
 }
 
-/* Keep the page and fixed order bar in place when Popup Maker locks scrolling. */
-html:has(body.product-detail-page) { scrollbar-gutter: stable; }
+
 html.pum-open.pum-open-overlay.pum-open-scrollable body.product-detail-page > #wrapper {
   padding-right: 0;
 }

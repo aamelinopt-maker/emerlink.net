@@ -1,1 +1,1 @@
-flatsomeVars.assets_url = '../../wp-content/themes/flatsome/assets/';
+flatsomeVars.assets_url = '../../../emerlink.net/wp-content/themes/flatsome/assets/';
