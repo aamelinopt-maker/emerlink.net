@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Логика квиза Emerlink</title>
+  <style>
+    :root{--orange:#ff4d00;--ink:#17191d;--muted:#696a70;--mist:#ededf1;--card:#fff;--line:#b9bbc0;--dark:#3f3f3f}
+    *{box-sizing:border-box}body{margin:0;background:#f7f7f8;color:var(--ink);font-family:Montserrat,Arial,sans-serif}main{max-width:1320px;margin:auto;padding:50px 28px 70px}h1{margin:0;font-size:42px;line-height:1.12}header p{max-width:800px;margin:16px 0 0;color:var(--muted);font-size:17px;line-height:1.55}.legend{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 40px}.legend span{padding:9px 13px;border-radius:99px;background:#fff;font-size:13px}.legend b{display:inline-block;width:9px;height:9px;margin-right:7px;border-radius:50%;background:var(--orange)}.legend .decision b{background:var(--dark)}.legend .result b{background:#74a950}
+    .flow{display:grid;grid-template-columns:repeat(5,minmax(170px,1fr));gap:18px;align-items:stretch}.stage{position:relative;display:flex;flex-direction:column;gap:14px;min-height:485px;padding:20px;border-radius:18px;background:var(--mist)}.stage:after{position:absolute;z-index:2;top:50%;right:-27px;width:35px;height:2px;background:var(--line);content:""}.stage:before{position:absolute;z-index:3;top:calc(50% - 4px);right:-27px;border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:8px solid var(--line);content:""}.stage:last-child:after,.stage:last-child:before{display:none}.stage__number{color:var(--orange);font-size:13px;font-weight:700;letter-spacing:.08em}.stage h2{margin:0;font-size:21px;line-height:1.2}.stage__copy{margin:0 0 2px;color:var(--muted);font-size:14px;line-height:1.45}.node{padding:14px;border-radius:12px;background:var(--card);box-shadow:0 2px 12px rgba(25,25,25,.05);font-size:14px;line-height:1.4}.node strong{display:block;margin-bottom:5px;font-size:14px}.node small{display:block;color:var(--muted);font-size:12px;line-height:1.4}.node--action{border-left:4px solid var(--orange)}.node--check{border:1px dashed var(--dark);background:#fcfcfc}.node--result{border-left:4px solid #74a950}.node--dark{background:var(--dark);color:#fff}.node--dark small{color:#ddd}.node ul{margin:7px 0 0;padding-left:18px}.node li{margin:3px 0}.branches{display:grid;grid-template-columns:1fr 1fr;gap:8px}.branch{padding:9px;border-radius:9px;background:#fff;font-size:12px;line-height:1.35}.branch--free{background:#fff4ef;color:#9c3005}.decision-note{padding:9px 10px;border-radius:9px;background:#fff;font-size:12px;line-height:1.35}.decision-note b{color:var(--orange)}
+    .recommendations{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}.recommendations article{padding:16px;border-radius:13px;background:#fff}.recommendations h3{margin:0 0 9px;color:var(--orange);font-size:15px}.recommendations p{margin:0;color:var(--muted);font-size:13px;line-height:1.45}.footnote{margin:28px 0 0;padding:20px 22px;border-radius:15px;background:var(--dark);color:#fff;font-size:15px;line-height:1.5}.footnote b{color:var(--orange)}
+    @media(max-width:1050px){.flow{grid-template-columns:1fr}.stage{min-height:0}.stage:after{top:auto;right:auto;bottom:-24px;left:50%;width:2px;height:28px}.stage:before{top:auto;right:auto;bottom:-25px;left:calc(50% - 4px);border-top:8px solid var(--line);border-right:5px solid transparent;border-bottom:0;border-left:5px solid transparent}.recommendations{grid-template-columns:1fr 1fr}}@media(max-width:600px){main{padding:32px 16px 45px}h1{font-size:31px}.recommendations{grid-template-columns:1fr}.stage{padding:17px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Логическая схема квиза подбора решения</h1>
+      <p>Квиз помогает собрать параметры проекта, показать релевантные направления Emerlink и передать инженеру структурированную заявку с контактами и свободным описанием задачи.</p>
+    </header>
+    <div class="legend"><span><b></b>Действие пользователя</span><span class="decision"><b></b>Проверка / ветвление</span><span class="result"><b></b>Результат</span></div>
+
+    <section class="flow" aria-label="Последовательность работы квиза">
+      <article class="stage">
+        <span class="stage__number">СТАРТ</span><h2>Открытие квиза</h2><p class="stage__copy">Пользователь нажимает «Подобрать решение под вашу задачу» в первом экране.</p>
+        <div class="node node--action"><strong>Модальное окно</strong><small>Показывается шаг 1 из 4, страница под ним блокируется от прокрутки.</small></div>
+        <div class="node node--check"><strong>Начать подбор</strong><small>Кнопка «Продолжить» открывает следующий шаг только после проверки выбора.</small></div>
+      </article>
+
+      <article class="stage">
+        <span class="stage__number">ШАГ 1</span><h2>Направление задачи</h2><p class="stage__copy">Можно отметить до двух направлений.</p>
+        <div class="branches">
+          <div class="branch">Прямой эфир и мобильная трансляция</div><div class="branch">Доставка видео по IP</div>
+          <div class="branch">Кодирование / декодирование</div><div class="branch">ТВ-потоки, реклама, субтитры</div>
+          <div class="branch">Управление, мониторинг, звук</div><div class="branch">Сеть, спутник, защищённая связь</div>
+          <div class="branch">LED-экран / контроллер</div><div class="branch">Аксессуар / расширение</div>
+        </div>
+        <div class="node node--check"><strong>Есть выбор?</strong><small><b>Да:</b> сохранить до 2 направлений.<br><b>Нет:</b> нужно заполнить свободное поле.</small></div>
+        <div class="branch branch--free">Свободное поле: «Не нашли подходящий вариант? Опишите задачу своими словами».</div>
+      </article>
+
+      <article class="stage">
+        <span class="stage__number">ШАГИ 2–3</span><h2>Уточнение параметров</h2><p class="stage__copy">Квиз не требует технических знаний: неизвестные параметры можно пропустить.</p>
+        <div class="node node--action"><strong>Приоритеты проекта</strong><ul><li>мобильность или стационарная аппаратная;</li><li>ПО или интеграция;</li><li>резервирование;</li><li>защищённая связь.</li></ul></div>
+        <div class="node node--action"><strong>Видеотракт и контекст</strong><ul><li>SDI, HDMI, IP/MPEG-TS, ASI;</li><li>количество потоков;</li><li>срок реализации;</li><li>свободные детали и требования.</li></ul></div>
+        <div class="decision-note"><b>Логика:</b> все отмеченные значения добавляются к заявке. Пустые поля не блокируют пользователя.</div>
+      </article>
+
+      <article class="stage">
+        <span class="stage__number">ШАГ 4</span><h2>Предварительный подбор</h2><p class="stage__copy">На основе выбранных направлений квиз показывает до шести релевантных продуктов.</p>
+        <div class="node node--dark"><strong>Механизм рекомендаций</strong><small>Каждое направление связано с группой продуктов. При выборе двух направлений списки объединяются, дубли убираются.</small></div>
+        <div class="node node--action"><strong>Контактные данные</strong><small>Имя — опционально. Обязателен телефон или e-mail, а также согласие на обработку персональных данных.</small></div>
+        <div class="node node--check"><strong>Проверка перед отправкой</strong><small>Нет контакта → подсказка.<br>Нет согласия → подсказка.<br>Всё заполнено → заявка отправляется.</small></div>
+      </article>
+
+      <article class="stage">
+        <span class="stage__number">ФИНАЛ</span><h2>Заявка и обратная связь</h2><p class="stage__copy">Пользователь получает подтверждение, инженер — структурированную информацию.</p>
+        <div class="node node--result"><strong>В заявку передаются</strong><ul><li>выбранные направления;</li><li>приоритеты;</li><li>параметры видеотракта;</li><li>свободное описание;</li><li>контакты.</li></ul></div>
+        <div class="node node--result"><strong>Пользователь видит</strong><small>Сообщение об отправке и список предварительно подходящих решений со ссылками на страницы продуктов.</small></div>
+      </article>
+    </section>
+
+    <section class="recommendations" aria-label="Примеры правил рекомендаций">
+      <article><h3>Мобильный эфир</h3><p>Emerlink Video 3.0, Encoder Mini, Duplex.</p></article>
+      <article><h3>IP-доставка</h3><p>ADS, Encoder, Decoder, Platform.</p></article>
+      <article><h3>ТВ-потоки</h3><p>Multiplexer, Remultiplexer, Switcher, Splicer, Wrapper, Sub.</p></article>
+      <article><h3>Сеть и спутник</h3><p>Emerlink PRO, PRO mini, SAT. Для LED-задач — категория экранов и контроллеров.</p></article>
+    </section>
+    <p class="footnote"><b>Важно:</b> квиз не заменяет инженерное проектирование. Он сокращает путь до точной конфигурации: фиксирует контекст, отсекает нерелевантные направления и оставляет место для нестандартных требований.</p>
+  </main>
+</body>
+</html>
