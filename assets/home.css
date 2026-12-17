@@ -1679,7 +1679,7 @@ if (window.location.href === 'https://emer.yamedicina.ru/contacts/') {
 :root{--tz-orange:#ff4d00;--tz-charcoal:#3f3f3f;--tz-mist:#ededf1;--tz-ink:#17191d}
 
 /* CTA на нативном первом экране */
-#tz2-hero-cta{margin:18px 0 0!important;border-color:var(--tz-orange)!important;color:var(--tz-orange)!important;background:rgba(0,0,0,.16)!important}
+#tz2-hero-cta{margin:18px 0 0!important;border-color:var(--tz-orange)!important;color:#fff!important;background:var(--tz-orange)!important}
 #tz2-hero-cta:hover{background:var(--tz-orange)!important;color:#fff!important}
 #section_861199043 .tz2-hero-headline{margin:0 0 24px!important;color:#fff!important;font-family:montserrat_bold,Montserrat,Arial,sans-serif;font-size:clamp(30px,3.2vw,48px);font-weight:700;line-height:1.22}
 #section_861199043 .tz2-hero-points{margin:0;padding:0;list-style:none;color:#fff;font-family:montserrat,Montserrat,Arial,sans-serif;font-size:17px;line-height:1.55}
