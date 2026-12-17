@@ -1,0 +1,146 @@
+<header class="header header-full-width has-sticky sticky-shrink" id="header">
+<div class="header-wrapper">
+<div class="header-main" id="masthead">
+<div class="header-inner flex-row container logo-left medium-logo-center" role="navigation">
+<div class="flex-col logo" id="logo">
+<a href="{{home}}" rel="home" title="Emerlink - Собственная линейка оборудования. Разработка ПО с уникальным функционалом. Полный спектр задач по проектированию и интеграции.">
+<img alt="Emerlink" class="header_logo header-logo" height="187" src="{{assets}}/85c660baf09e6e2355ba.svg" width="1587"/><img alt="Emerlink" class="header-logo-dark" height="187" src="{{assets}}/85c660baf09e6e2355ba.svg" width="1587"/></a>
+</div>
+<div class="flex-col show-for-medium flex-left">
+<ul class="mobile-nav nav nav-left">
+</ul>
+</div>
+<div class="flex-col hide-for-medium flex-left flex-grow">
+<ul class="header-nav header-nav-main nav nav-left nav-uppercase">
+<li class="html custom html_topbar_left"><div class="mega-menu-wrap" id="mega-menu-wrap-primary"><div class="mega-menu-toggle"><div class="mega-toggle-blocks-left"><div class="mega-toggle-block mega-menu-toggle-animated-block mega-toggle-block-1" id="mega-toggle-block-1"><button aria-controls="mega-menu-primary" aria-expanded="false" aria-haspopup="true" aria-label="Toggle Menu" class="mega-toggle-animated mega-toggle-animated-slider" type="button">
+<span class="mega-toggle-animated-box">
+<span class="mega-toggle-animated-inner"></span>
+</span>
+</button></div></div><div class="mega-toggle-blocks-center"></div><div class="mega-toggle-blocks-right"></div></div><ul class="mega-menu max-mega-menu mega-menu-horizontal mega-no-js" data-breakpoint="1400" data-document-click="collapse" data-effect="slide" data-effect-mobile="slide_right" data-effect-speed="200" data-effect-speed-mobile="200" data-event="hover_intent" data-mobile-direction="vertical" data-mobile-force-width="false" data-mobile-state="collapse_all" data-panel-inner-width="100vw" data-panel-width="100vw" data-second-click="go" data-unbind="true" data-vertical-behaviour="standard" id="mega-menu-primary"><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3477" id="mega-menu-item-3477"><a class="mega-menu-link" href="https://emerlink.net/about/">О компании</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-megamenu mega-menu-grid mega-align-bottom-left mega-menu-item-3481" id="mega-menu-item-3481"><a aria-controls="mega-sub-menu-3481" aria-expanded="false" class="mega-menu-link" href="https://emerlink.net/products/">Оборудование<span aria-hidden="true" class="mega-indicator"></span></a>
+<ul class="mega-sub-menu" id="mega-sub-menu-3481" role="presentation">
+<li class="mega-menu-row" id="mega-menu-3481-0">
+<ul class="mega-sub-menu" role="presentation" style="--columns:12">
+<li class="mega-menu-column mega-menu-columns-2-of-12 mega-hide-on-mobile" id="mega-menu-3481-0-0" style="--columns:12; --span:2"></li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3481-0-1" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-10" id="mega-menu-item-text-10"> <div class="textwidget"><p>Универсальные платформы:</p>
+<p><a href="https://emerlink.net/products/emerlink-platform-compact/">Emerlink Platform Compact</a><br/>
+<a href="https://emerlink.net/products/emerlink-platform/">Emerlink Platform</a><br/>
+<a href="https://emerlink.net/products/emerlink-platform-2/">Emerlink Platform 2</a></p>
+</div>
+</li> </ul>
+</li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3481-0-2" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-11" id="mega-menu-item-text-11"> <div class="textwidget"><p>Портативное оборудование:</p>
+<p><a href="{{product}}">Emerlink Encoder Mini</a><br/>
+<a href="https://emerlink.net/products/emerlink-duplex/">Emerlink Duplex</a><br/>
+<a href="https://emerlink.net/products/emerlink-video-2-0/">Emerlink Video 2.0</a><br/>
+<a href="https://emerlink.net/products/emerlink-video-3-0/">Emerlink Video 3.0</a></p>
+</div>
+</li> </ul>
+</li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3481-0-3" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-12" id="mega-menu-item-text-12"> <div class="textwidget"><p>Аксессуары Эмерлинк:</p>
+<p><a href="https://emerlink.net/accesorise/emerlink-charger/">Emerlink Charger</a><br/>
+<a href="https://emerlink.net/accesorise/emerlink-extender/">Emerlink Extender</a><br/>
+<a href="https://emerlink.net/accesorise/emerlink-audiocard/">Emerlink Audiocard</a></p>
+</div>
+</li> </ul>
+</li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3481-0-4" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-13" id="mega-menu-item-text-13"> <div class="textwidget"><p>Сетевое оборудование:</p>
+<p><a href="https://emerlink.net/setevoe_oborudovanie/emerlink-sat/">Emerlink SAT</a><br/>
+<a href="https://emerlink.net/setevoe_oborudovanie/emerlink-pro/">Emerlink PRO</a><br/>
+<a href="https://emerlink.net/setevoe_oborudovanie/emerlink-pro-mini/">Emerlink PRO mini</a></p>
+</div>
+</li> </ul>
+</li> </ul>
+</li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-has-children mega-menu-megamenu mega-menu-grid mega-align-bottom-left mega-menu-item-3482" id="mega-menu-item-3482"><a aria-controls="mega-sub-menu-3482" aria-expanded="false" class="mega-menu-link" href="https://emerlink.net/professionalsoftware/">Программное обеспечение<span aria-hidden="true" class="mega-indicator"></span></a>
+<ul class="mega-sub-menu" id="mega-sub-menu-3482" role="presentation">
+<li class="mega-menu-row" id="mega-menu-3482-0">
+<ul class="mega-sub-menu" role="presentation" style="--columns:12">
+<li class="mega-menu-column mega-menu-columns-2-of-12 mega-hide-on-mobile" id="mega-menu-3482-0-0" style="--columns:12; --span:2"></li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3482-0-1" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-14" id="mega-menu-item-text-14"> <div class="textwidget"><p>Компрессия и декомпрессия:</p>
+<p><a href="https://emerlink.net/professionalsoftware/encoder/">Emerlink Encoder</a><br/>
+<a href="https://emerlink.net/professionalsoftware/decoder/">Emerlink Decoder</a></p>
+</div>
+</li> </ul>
+</li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3482-0-2" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-15" id="mega-menu-item-text-15"> <div class="textwidget"><p>Гарантированная доставка видео:</p>
+<p><a href="https://emerlink.net/professionalsoftware/switcher/">Switcher</a><br/>
+<a href="https://emerlink.net/professionalsoftware/ads/">Emerlink ADS</a></p>
+</div>
+</li> </ul>
+</li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3482-0-3" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-16" id="mega-menu-item-text-16"> <div class="textwidget"><p>Управление и мониторинг:</p>
+<p><a href="https://emerlink.net/professionalsoftware/audio-matrix/">Emerlink Audio Matrix</a><br/>
+<a href="https://emerlink.net/professionalsoftware/sdn-controller/">Emerlink SDN Controller</a><br/>
+<a href="https://emerlink.net/professionalsoftware/emerlab-control/">Control</a></p>
+</div>
+</li> </ul>
+</li><li class="mega-menu-column mega-menu-columns-2-of-12" id="mega-menu-3482-0-4" style="--columns:12; --span:2">
+<ul class="mega-sub-menu">
+<li class="mega-menu-item mega-menu-item-type-widget widget_text mega-menu-item-text-17" id="mega-menu-item-text-17"> <div class="textwidget"><p>Обработка и преобразование видео:</p>
+<p><a href="https://emerlink.net/professionalsoftware/transcoder/">Emerlink Transcoder</a><br/>
+<a href="https://emerlink.net/professionalsoftware/multiplexer/">Emerlink Multiplexer</a><br/>
+<a href="https://emerlink.net/professionalsoftware/emerlink-remultiplexer/">Emerlink Remultiplexer</a><br/>
+<a href="https://emerlink.net/professionalsoftware/wrapper/">Wrapper</a><br/>
+<a href="https://emerlink.net/professionalsoftware/splicer/">Emerlink Splicer</a><br/>
+<a href="https://emerlink.net/professionalsoftware/sub/">Emerlink Sub</a></p>
+</div>
+</li> </ul>
+</li> </ul>
+</li></ul>
+</li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3480" id="mega-menu-item-3480"><a class="mega-menu-link" href="https://emerlink.net/solutions/">Решения</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3479" id="mega-menu-item-3479"><a class="mega-menu-link" href="https://emerlink.net/support/">Поддержка</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-4345" id="mega-menu-item-4345"><a class="mega-menu-link" href="https://emerlink.net/reviews/">Отзывы</a></li><li class="mega-menu-item mega-menu-item-type-post_type mega-menu-item-object-page mega-menu-item-3478" id="mega-menu-item-3478"><a class="mega-menu-link" href="https://emerlink.net/contacts/">Контакты</a></li></ul><button aria-controls="mega-menu-primary" aria-label="Close" class="mega-close"></button></div></li><li class="html custom html_topbar_right">
+</li> </ul>
+</div>
+<div class="flex-col hide-for-medium flex-right">
+<ul class="header-nav header-nav-main nav nav-right nav-uppercase">
+<li class="html header-button-1">
+<div class="header-button">
+<a class="button secondary is-outline lowercase" href="tel:+74996851322" style="border-radius:10px;">
+<span>Тел: +7 (499) 685-13-22</span>
+</a>
+</div>
+</li>
+<li class="html header-button-2">
+<div class="header-button">
+<a class="button secondary lowercase" href="https://emerlink.net/contactus/" style="border-radius:10px;">
+<span>Связаться с нами</span>
+<i aria-hidden="true" class="icon-chat"></i></a>
+</div>
+</li>
+</ul>
+</div>
+<div class="flex-col show-for-medium flex-right">
+<ul class="mobile-nav nav nav-right">
+<li class="html custom html_topbar_right">
+</li><li class="nav-icon has-icon">
+<a aria-controls="main-menu" aria-expanded="false" aria-label="Menu" class="is-small" data-bg="main-menu-overlay" data-color="" data-open="#main-menu" data-pos="right" href="#main-menu">
+<i class="icon-menu"></i>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="header-bottom wide-nav show-for-medium" id="wide-nav">
+<div class="flex-row container">
+<div class="flex-col show-for-medium flex-grow">
+<ul class="nav header-bottom-nav nav-center mobile-nav nav-uppercase">
+<li class="html header-button-1">
+<div class="header-button">
+<a class="button secondary is-outline lowercase" href="tel:+74996851322" style="border-radius:10px;">
+<span>Тел: +7 (499) 685-13-22</span>
+</a>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="header-bg-container fill"><div class="header-bg-image fill"></div><div class="header-bg-color fill"></div></div> </div>
+</header>

@@ -35,6 +35,8 @@ with sync_playwright() as p:
     page.locator('a[data-open="#main-menu"]').click()
     page.wait_for_selector('.mfp-ready #main-menu')
     assert page.locator('.mfp-ready #main-menu').is_visible()
+    if name == 'product':
+     assert not page.locator('.product-sticky-bar').is_visible()
     page.keyboard.press('Escape')
     page.wait_for_selector('.mfp-wrap', state='detached')
    elif w == 1440:
@@ -49,10 +51,15 @@ with sync_playwright() as p:
    if name=='product':
     page.locator('[data-gallery-next]').click();assert page.locator('[data-gallery-thumb]').nth(1).get_attribute('aria-selected')=='true'
     page.locator('.product-price-info').click();assert page.locator('.product-price-info').get_attribute('aria-expanded')=='true';page.keyboard.press('Escape')
+   if name == 'home':
+    assert page.locator('#tz2-hero-cta').evaluate("el => getComputedStyle(el).backgroundColor") == 'rgb(254, 80, 0)'
    page.locator('#tz2-hero-cta').click();assert page.locator('#tz2-quiz-modal').get_attribute('aria-hidden')=='false'
    page.locator('.tz2-quiz__next').click();assert page.locator('.tz2-quiz__validation').is_visible()
    page.locator('[data-choice="live"]').click()
    for _ in range(3):page.locator('.tz2-quiz__next').click()
+   page.locator('input[name="email"]').fill('invalid@')
+   page.locator('.tz2-quiz__submit').click()
+   assert page.locator('.tz2-quiz__validation').is_visible()
    page.locator('input[name="email"]').fill('demo@example.com');page.locator('input[name="consent"]').check();page.locator('.tz2-quiz__submit').click()
    assert page.locator('[data-step="5"]').is_visible();page.keyboard.press('Escape');assert page.locator('#tz2-quiz-modal').get_attribute('aria-hidden')=='true'
    if name=='product':

@@ -1,0 +1,68 @@
+<div class="mobile-sidebar no-scrollbar mfp-hide" id="main-menu">
+<div class="sidebar-menu no-scrollbar">
+<ul class="nav nav-sidebar nav-vertical nav-uppercase" data-tab="1">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1012" id="menu-item-1012"><a href="https://emerlink.net/about/">О компании</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2983" id="menu-item-2983"><a href="https://emerlink.net/products/">Универсальные платформы</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3436" id="menu-item-3436"><a href="https://emerlink.net/products/emerlink-platform-compact/">Emerlink Platform Compact</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3438" id="menu-item-3438"><a href="https://emerlink.net/products/emerlink-platform/">Emerlink Platform</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3437" id="menu-item-3437"><a href="https://emerlink.net/products/emerlink-platform-2/">Emerlink Platform 2</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3440" id="menu-item-3440"><a href="https://emerlink.net/products/">Портативное оборудование</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3443" id="menu-item-3443"><a href="{{product}}">Emerlink Encoder Mini</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3444" id="menu-item-3444"><a href="https://emerlink.net/products/emerlink-duplex/">Emerlink Duplex</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3442" id="menu-item-3442"><a href="https://emerlink.net/products/emerlink-video-2-0/">Emerlink Video 2.0</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3441" id="menu-item-3441"><a href="https://emerlink.net/products/emerlink-video-3-0/">Emerlink Video 3.0</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3445" id="menu-item-3445"><a href="https://emerlink.net/accesorise/">Акссесуары Эмерлинк</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3447" id="menu-item-3447"><a href="https://emerlink.net/accesorise/emerlink-charger/">Emerlink Charger</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3446" id="menu-item-3446"><a href="https://emerlink.net/accesorise/emerlink-extender/">Emerlink Extender</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3448" id="menu-item-3448"><a href="https://emerlink.net/accesorise/emerlink-audiocard/">Emerlink Audiocard</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3453" id="menu-item-3453"><a href="https://emerlink.net/setevoe_oborudovanie/">Сетевое оборудование</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3454" id="menu-item-3454"><a href="https://emerlink.net/setevoe_oborudovanie/emerlink-sat/">Emerlink SAT</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3456" id="menu-item-3456"><a href="https://emerlink.net/setevoe_oborudovanie/emerlink-pro/">Emerlink Pro</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3455" id="menu-item-3455"><a href="https://emerlink.net/setevoe_oborudovanie/emerlink-pro-mini/">Emerlink Pro mini</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-2984" id="menu-item-2984"><a href="https://emerlink.net/professionalsoftware/">ПО компрессия и декомпрессия</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3458" id="menu-item-3458"><a href="https://emerlink.net/professionalsoftware/encoder/">Emerlink Encoder</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3459" id="menu-item-3459"><a href="https://emerlink.net/professionalsoftware/decoder/">Emerlink Decoder</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3460" id="menu-item-3460"><a href="https://emerlink.net/professionalsoftware/">ПО доставка видео</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3461" id="menu-item-3461"><a href="https://emerlink.net/professionalsoftware/switcher/">Switcher</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3462" id="menu-item-3462"><a href="https://emerlink.net/professionalsoftware/ads/">Emerlink ADS</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3457" id="menu-item-3457"><a href="https://emerlink.net/professionalsoftware/">ПО управление и мониторинг</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3465" id="menu-item-3465"><a href="https://emerlink.net/professionalsoftware/audio-matrix/">Emerlink Audio Matrix</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3466" id="menu-item-3466"><a href="https://emerlink.net/professionalsoftware/sdn-controller/">Emerlink SDN Controller</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3464" id="menu-item-3464"><a href="https://emerlink.net/professionalsoftware/emerlab-control/">Control</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3463" id="menu-item-3463"><a href="https://emerlink.net/professionalsoftware/">ПО обработка и преобразование видео</a>
+<ul class="sub-menu nav-sidebar-ul children">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3472" id="menu-item-3472"><a href="https://emerlink.net/professionalsoftware/transcoder/">Emerlink Transcoder</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3468" id="menu-item-3468"><a href="https://emerlink.net/professionalsoftware/multiplexer/">Emerlink Multiplexer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3469" id="menu-item-3469"><a href="https://emerlink.net/professionalsoftware/emerlink-remultiplexer/">Emerlink Remultiplexer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3467" id="menu-item-3467"><a href="https://emerlink.net/professionalsoftware/wrapper/">Wrapper</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3470" id="menu-item-3470"><a href="https://emerlink.net/professionalsoftware/splicer/">Emerlink Splicer</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3471" id="menu-item-3471"><a href="https://emerlink.net/professionalsoftware/sub/">Emerlink Sub</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2581" id="menu-item-2581"><a href="https://emerlink.net/solutions/">Решения</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2578" id="menu-item-2578"><a href="https://emerlink.net/support/">Поддержка</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1283" id="menu-item-1283"><a href="https://emerlink.net/contacts/">Контакты</a></li>
+</ul>
+</div>
+</div>

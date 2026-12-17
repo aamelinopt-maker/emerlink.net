@@ -1,0 +1,247 @@
+/* Shared design rules. Page styles contain content-specific layouts only. */
+:root {
+  --site-accent: #fe5000;
+  --site-accent-hover: #df4300;
+  --site-ink: #17191d;
+  --site-muted: #626268;
+  --site-surface: #fff;
+  --site-background: #ebebed;
+  --site-radius: 12px;
+  --site-control-radius: 28px;
+  --site-gap: 20px;
+  --site-title-size: clamp(30px, 3.2vw, 48px);
+  --site-heading-size: clamp(24px, 2.4vw, 36px);
+  --tz-orange: var(--site-accent);
+  --tz-charcoal: #3f3f3f;
+  --tz-mist: #ededf1;
+  --tz-ink: var(--site-ink);
+}
+
+/* Shared content typography; the hero keeps its white text. */
+#section_861199043 .tz2-hero-headline,
+.product-page__title {
+  font-size: var(--site-title-size);
+  line-height: 1.22;
+}
+.tz2-native-title,
+.tz2-feedback-card > h2,
+.product-section__content > h2 {
+  font-size: var(--site-heading-size);
+  line-height: 1.25;
+}
+
+/* One shape, color, weight and touch target for primary content actions. */
+#tz2-hero-cta,
+.product-page .button.product-order,
+.product-sticky-bar .button,
+.tz2-feedback-form > button,
+.tz2-native-form > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 48px;
+  border: 2px solid var(--site-accent);
+  border-radius: var(--site-control-radius);
+  background: var(--site-accent);
+  color: #fff;
+  padding: 10px 20px;
+  font: 14px/1.35 montserrat_bold, Montserrat, Arial, sans-serif;
+  text-transform: none;
+  text-align: center;
+  white-space: normal;
+  cursor: pointer;
+}
+#tz2-hero-cta:hover,
+.product-page .button.product-order:hover,
+.product-sticky-bar .button:hover,
+.tz2-feedback-form > button:hover,
+.tz2-native-form > button:hover {
+  border-color: var(--site-accent-hover);
+  background: var(--site-accent-hover);
+  color: #fff;
+}
+#tz2-hero-cta { max-width: 100%; }
+#tz2-hero-cta > span { min-width: 0; }
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--site-accent);
+  outline-offset: 3px;
+}
+
+/* The order bar shares the header instead of covering it. */
+.product-sticky-bar { top: 70px; }
+@media (max-width: 700px) {
+  .product-sticky-bar { top: auto; }
+  body.product-detail-page { padding-bottom: 82px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; }
+}
+
+/* One dialog and one responsive layout on both pages. */
+body.tz2-quiz-open { overflow: hidden; }
+.tz2-quiz {
+  position: fixed;
+  z-index: 100000;
+  inset: 0;
+  display: none;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  font-family: montserrat, Montserrat, Arial, sans-serif;
+}
+.tz2-quiz.is-open { display: flex; }
+.tz2-quiz__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 12, 18, .75);
+  backdrop-filter: blur(4px);
+}
+.tz2-quiz__window {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: min(820px, 100%);
+  height: min(800px, calc(100dvh - 40px));
+  max-height: calc(100dvh - 40px);
+  padding: 34px 42px 30px;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--site-surface);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .35);
+  color: var(--site-ink);
+}
+.tz2-quiz__close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #45454a;
+  font: 32px/1 Arial, sans-serif;
+}
+.tz2-quiz__close:hover { background: var(--tz-mist); color: var(--site-accent); }
+.tz2-quiz__head { flex: 0 0 auto; padding-right: 20px; }
+.tz2-quiz__eyebrow {
+  margin: 0 0 10px;
+  color: var(--site-accent);
+  font: 12px/1.4 montserrat_bold, Montserrat, Arial, sans-serif;
+  letter-spacing: .12em;
+}
+.tz2-quiz__head h2 { margin: 0; color: var(--site-ink); font-size: 32px; line-height: 1.15; }
+.tz2-quiz__progress { display: flex; gap: 7px; margin: 18px 0 22px; }
+.tz2-quiz__progress span { flex: 1; height: 4px; border-radius: 4px; background: #dcdce2; }
+.tz2-quiz__progress .is-active { background: var(--site-accent); }
+#tz2-quiz-form {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: 0;
+}
+.tz2-quiz__step { display: none; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 2px 6px 6px 2px; }
+.tz2-quiz__step.is-active { display: block; grid-row: 1; }
+.tz2-quiz__step h3 { margin: 0 0 8px; color: var(--site-ink); font-size: 24px; line-height: 1.25; }
+.tz2-quiz__hint { margin: 0 0 14px; color: var(--site-muted); font-size: 14px; line-height: 1.45; }
+.tz2-quiz__options, .tz2-quiz__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.tz2-quiz__options button {
+  min-width: 0;
+  min-height: 60px;
+  margin: 0;
+  padding: 12px 15px;
+  border: 1px solid #d5d5dd;
+  border-radius: var(--site-radius);
+  background: #fff;
+  color: #424247;
+  font: 14px/1.4 montserrat, Montserrat, Arial, sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: left;
+  white-space: normal;
+}
+.tz2-quiz__options button:hover, .tz2-quiz__options button.is-selected { border-color: var(--site-accent); background: #fff3ec; color: var(--site-ink); }
+.tz2-quiz__free, .tz2-quiz__fields label { display: block; margin: 0; font-size: 13px; }
+.tz2-quiz__free { margin-top: 16px; }
+.tz2-quiz__free > span, .tz2-quiz__fields label > span { display: block; margin-bottom: 7px; font-family: montserrat_bold, Montserrat, Arial, sans-serif; }
+.tz2-quiz input, .tz2-quiz select, .tz2-quiz textarea { box-sizing: border-box; width: 100%; min-height: 46px; margin: 0; border: 1px solid #d5d5dd; border-radius: 8px; padding: 10px 12px; box-shadow: none; font: 14px/1.4 montserrat, Montserrat, Arial, sans-serif; }
+.tz2-quiz textarea { resize: vertical; min-height: 100px; }
+.tz2-quiz__fields label:last-child { grid-column: 1 / -1; }
+.tz2-quiz__contact { margin-top: 14px; }
+.tz2-quiz__contact label:last-child { grid-column: auto; }
+.tz2-quiz__recommendation { padding: 14px; border-radius: 10px; background: var(--tz-mist); font-size: 13px; }
+.tz2-quiz__recommendation p { margin: 0 0 8px; }
+.tz2-quiz__recommendation > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.tz2-quiz__recommendation a { display: inline-flex; gap: 5px; padding: 8px 12px; border-radius: 20px; background: #fff; color: var(--site-ink); }
+.tz2-quiz__recommendation a:hover { background: var(--site-accent); color: #fff; }
+.tz2-quiz__consent { display: flex; align-items: flex-start; gap: 9px; margin-top: 14px; color: var(--site-muted); font-size: 13px; line-height: 1.4; }
+.tz2-quiz__consent input { flex: 0 0 18px; width: 18px; min-height: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--site-accent); }
+.tz2-quiz__validation { grid-row: 2; margin: 10px 0 0; color: #b6250e; font-size: 13px; line-height: 1.4; }
+.tz2-quiz__actions { display: flex; grid-row: 3; gap: 12px; padding-top: 18px; }
+.tz2-quiz__actions button { min-height: 48px; margin: 0; padding: 10px 24px; border: 2px solid var(--site-accent); border-radius: var(--site-control-radius); background: var(--site-accent); color: #fff; font: 14px/1.35 montserrat_bold, Montserrat, Arial, sans-serif; text-transform: none; }
+.tz2-quiz__actions button:hover { border-color: var(--site-accent-hover); background: var(--site-accent-hover); }
+.tz2-quiz__actions .tz2-quiz__back { border-color: #777; background: #fff; color: #444; }
+.tz2-quiz__submit { margin-left: auto !important; }
+.tz2-quiz__success { text-align: center; }
+.tz2-quiz__success-icon { display: grid; place-items: center; width: 54px; height: 54px; margin: 0 auto 13px; border-radius: 50%; background: var(--site-accent); color: #fff; font-size: 30px; }
+.tz2-quiz__success p { max-width: 540px; margin: 11px auto; color: var(--site-muted); font-size: 15px; line-height: 1.5; }
+#tz2-quiz-summary { padding: 14px; border-radius: 10px; background: var(--tz-mist); font-size: 14px; }
+#tz2-quiz-summary strong, #tz2-quiz-summary span { display: block; }
+#tz2-quiz-summary span { margin-top: 6px; }
+.tz2-quiz__success.is-active ~ .tz2-quiz__actions { display: none; }
+@media (max-width: 700px) {
+  .tz2-quiz { padding: 10px; }
+  .tz2-quiz__window { height: min(800px, calc(100dvh - 20px)); max-height: calc(100dvh - 20px); padding: 30px 18px 20px; border-radius: 14px; }
+  .tz2-quiz__head h2 { font-size: 28px; }
+  .tz2-quiz__step h3 { font-size: 21px; }
+  .tz2-quiz__options, .tz2-quiz__fields { grid-template-columns: minmax(0, 1fr); }
+  .tz2-quiz__contact label:last-child { grid-column: 1; }
+  .tz2-quiz__actions button { padding: 10px 18px; }
+}
+@media (max-height: 520px) {
+  .tz2-quiz { padding: 8px; }
+  .tz2-quiz__window { height: calc(100dvh - 16px); max-height: calc(100dvh - 16px); padding: 16px 18px; }
+  .tz2-quiz__head h2 { font-size: 22px; }
+  .tz2-quiz__eyebrow { margin-bottom: 4px; }
+  .tz2-quiz__progress { margin: 10px 0; }
+  .tz2-quiz__actions { padding-top: 10px; }
+}
+
+/* A hidden order bar must not cover the header while translated upwards. */
+.product-sticky-bar {
+  top: var(--site-header-height, 70px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.product-sticky-bar.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.product-page [id], #main section[id] { scroll-margin-top: calc(var(--site-header-height, 70px) + 84px); }
+@media (max-width: 700px) {
+  .product-sticky-bar { top: auto; }
+  .tz2-quiz input, .tz2-quiz select, .tz2-quiz textarea,
+  .tz2-feedback-form input, .tz2-feedback-form textarea, .tz2-native-form input { font-size: 16px; }
+}
+
+#header .nav-icon > a { display: inline-flex; align-items: center; justify-content: center; padding: 10px; margin: -10px; }
+.tz2-quiz :is(button, input, select, textarea, a):focus-visible,
+.product-gallery__arrow:focus-visible,
+.product-gallery__thumbs button:focus-visible { outline: 2px solid var(--site-accent); outline-offset: 3px; }
+
+/* Shared navigation overlays take precedence over page-specific fixed controls. */
+.product-sticky-bar { z-index: 29; }
+body:has(.mfp-wrap) .product-sticky-bar,
+body:has(.mfp-wrap) #wpfront-scroll-top-container,
+html.mega-menu-primary-off-canvas-open .product-sticky-bar,
+html.mega-menu-primary-off-canvas-open #wpfront-scroll-top-container { visibility: hidden; pointer-events: none; }
