@@ -67,3 +67,23 @@
 /* Реестр продукции: фиксированная первая четвёрка без карусели. */
 #slider-1894436720{padding:0!important}#slider-1894436720 .slider{display:block!important;height:auto!important;transform:none!important}#slider-1894436720 .row{display:none!important}#slider-1894436720 #row-2039395778{display:flex!important;max-width:none!important;margin:0!important}#slider-1894436720 #row-2039395778>.col{flex:0 0 25%;max-width:25%}#slider-1894436720 .flickity-button,#slider-1894436720 .flickity-page-dots{display:none!important}
 @media(max-width:700px){#slider-1894436720 #row-2039395778{flex-wrap:wrap}#slider-1894436720 #row-2039395778>.col{flex-basis:50%;max-width:50%}}
+
+/* Show the main action before the trust badges on phones and small tablets. */
+@media (max-width: 849px) {
+  #section_861199043 > .section-content { display: flex; flex-direction: column; }
+  #row-723445478 { order: 0; }
+  #row-1877862343 { order: 1; }
+  #tz2-hero-trust { order: 2; }
+  #row-1877862343 > .col { padding-bottom: 20px; }
+  .home #tz2-hero-cta { margin-top: 0 !important; }
+}
+
+/* Compact the hero on short phones so the action remains above the fold. */
+@media (max-width: 549px) and (max-height: 740px) {
+  #section_861199043 { padding-top: 4px; }
+  #row-723445478 > .col { flex-basis: 100%; max-width: 100%; padding-bottom: 12px; }
+  #section_861199043 .tz2-hero-headline { font-size: clamp(22px, 6vw, 26px) !important; line-height: 1.15 !important; margin-bottom: 12px !important; }
+  #section_861199043 .tz2-hero-points { font-size: 14px; line-height: 1.4; }
+  #section_861199043 .tz2-hero-points li { margin: 3px 0; padding-left: 22px; }
+  .home #tz2-hero-cta { padding: 10px 14px !important; font-size: 12px !important; }
+}
