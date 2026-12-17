@@ -58,10 +58,16 @@ def build(check=False):
         text = re.sub(r'<script\b[^>]*src="[^\"]*/quiz\.js[^\"]*"[^>]*></script>', '', text)
         quiz = '<!-- site:quiz:start -->\n' + render('quiz', page, kind) + '\n<!-- site:quiz:end -->\n'
         text = text.replace('</body>', quiz + '<script src="' + versioned(ROOT / 'assets/quiz.js', page) + '"></script>\n</body>')
+        text = re.sub(r'<!-- site:critical-assets:start -->.*?<!-- site:critical-assets:end -->', '', text, flags=re.S)
         text = re.sub(r'<link\b[^>]*rel="stylesheet"[^>]*>', '', text)
         styles = '\n'.join('<link href="' + versioned(ROOT / 'assets' / css, page) + '" rel="stylesheet"/>'
                            for css in ['base.css', f'{kind}.css', 'theme-settings.css', 'site.css'])
-        text = text.replace('</head>', styles + '\n</head>')
+        fonts = ['montserrat-theme.woff2', '3322a44f0f475145a763.woff2', '137b6f8757d7ffb1769d.woff2', 'fl-icons.woff2', 'dashicons.woff']
+        preloads = '\n'.join('<link rel="preload" as="font" type="font/' + ('woff2' if name.endswith('.woff2') else 'woff') + '" crossorigin="anonymous" href="' + relative(ROOT / 'assets' / name, page) + '"/>' for name in fonts)
+        critical = '<!-- site:critical-assets:start -->\n' + preloads + '\n' + styles + '\n<!-- site:critical-assets:end -->\n'
+        charset = re.search(r'<meta\b[^>]*charset[^>]*>', text)
+        assert charset, 'A UTF-8 charset declaration must precede critical assets.'
+        text = text[:charset.end()] + '\n' + critical + text[charset.end():]
         # Share the actual menu library and lazy-loaded theme chunks as well.
         text = re.sub(r'<script\b[^>]*src="[^\"]*/3f6c13fecc76eb097788\.js[^\"]*"[^>]*></script>', '', text)
         chunk_base = relative(ROOT / 'emerlink.net/wp-content/themes/flatsome/assets', page) + '/'
