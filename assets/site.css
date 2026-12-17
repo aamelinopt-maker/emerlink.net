@@ -31,7 +31,7 @@
 }
 
 /* One shape, color, weight and touch target for primary content actions. */
-#tz2-hero-cta,
+.home #tz2-hero-cta,
 .product-page .button.product-order,
 .product-sticky-bar .button,
 .tz2-feedback-form > button,
@@ -52,7 +52,7 @@
   white-space: normal;
   cursor: pointer;
 }
-#tz2-hero-cta:hover,
+.home #tz2-hero-cta:hover,
 .product-page .button.product-order:hover,
 .product-sticky-bar .button:hover,
 .tz2-feedback-form > button:hover,
@@ -61,8 +61,8 @@
   background: var(--site-accent-hover);
   color: #fff;
 }
-#tz2-hero-cta { max-width: 100%; }
-#tz2-hero-cta > span { min-width: 0; }
+.home #tz2-hero-cta { max-width: 100%; }
+.home #tz2-hero-cta > span { min-width: 0; }
 :where(a, button, input, select, textarea):focus-visible {
   outline: 2px solid var(--site-accent);
   outline-offset: 3px;
