@@ -103,8 +103,6 @@
 #section_2084421058 { padding-block: 48px !important; }
 #section_2084421058 .section-content > .row { margin-inline: 0; }
 #section_2084421058 .section-content > .row > .col { padding: 0; }
-#section_1678339344 .slider-wrapper,
-#section_256925425 .slider-wrapper { width: calc(100% + 20px); margin-inline: -10px; }
 #section_1678339344 .slider > .row,
 #section_1678339344 .flickity-slider > .row,
 #section_256925425 .slider > .row,
@@ -137,3 +135,44 @@
 .home #main .home-band { background-color: var(--site-surface); }
 .home #main .home-band--muted { background-color: var(--site-background); }
 .site-catalog-card, .site-case-card { background-color: var(--site-background); }
+
+/* Reserve space for native controls and keep one height across all slides. */
+.home-carousel {
+  --carousel-gutter: 56px;
+  width: 100%;
+  margin-inline: 0;
+  padding-inline: var(--carousel-gutter);
+}
+.home-carousel > .slider { width: calc(100% + 20px); margin-inline: -10px; }
+.home-carousel > .slider > .row,
+.home-carousel .flickity-slider > .row { margin: 0; max-width: none; }
+.home-carousel .slider .row > .col { padding: 0 10px; }
+.home-carousel > .slider > .flickity-prev-next-button {
+  display: block;
+  width: 44px;
+  height: 44px;
+  top: 50%;
+  bottom: auto;
+  margin: -22px 0 0;
+  padding: 0;
+  transform: none !important;
+  transition: opacity .16s ease, color .16s ease;
+}
+.home-carousel > .slider > .flickity-prev-next-button.previous {
+  left: calc(10px - var(--carousel-gutter));
+  right: auto;
+}
+.home-carousel > .slider > .flickity-prev-next-button.next {
+  left: auto;
+  right: calc(10px - var(--carousel-gutter));
+}
+.home-carousel > .slider > .flickity-prev-next-button svg { width: 36px; height: 36px !important; padding: 7px; }
+@media (max-width: 849px) {
+  .home-carousel { padding-inline: 0; padding-bottom: 72px; }
+  .home-carousel > .slider > .flickity-prev-next-button {
+    top: 100%;
+    margin-top: 16px;
+  }
+  .home-carousel > .slider > .flickity-prev-next-button.previous { left: calc(50% - 50px); right: auto; }
+  .home-carousel > .slider > .flickity-prev-next-button.next { left: calc(50% + 6px); right: auto; }
+}

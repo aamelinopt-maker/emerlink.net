@@ -28,5 +28,7 @@ Broadcast engineers and integration buyers; desktop evaluation, phone browsing a
 - Homepage content sections alternate #ffffff and #ebebed, per the user’s December 18 swatches. Begin with categories on white; treat desktop/mobile catalogues as one logical band. Cards use the opposing neutral. The final subscription block is an explicit exception: retain its original orange background, white text and charcoal button, per the user’s subsequent correction. Keep the media hero, dark footer and brand orange actions.
 
 ## Off limits
+
+- Carousel navigation: native arrow controls outside the content, in side gutters above 849 px and below the carousel on smaller screens. Keep a stable height across slides (adaptiveHeight=false); the tablet registry remains a fixed grid. Explicit user request, December 18.
 - Navigation structure, business logic, analytics, new dependencies and changes to visual identity.
 - Do not undo the static first-paint fix, mobile-first CTA placement, carousel fix, or configuration link styling.
