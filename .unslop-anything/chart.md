@@ -24,6 +24,7 @@ Broadcast engineers and integration buyers; desktop evaluation, phone browsing a
 - Provided photos, logos, cases, testimonials and product claims: preserve user/source-supplied content; factual accuracy is not established by this visual review.
 - Homepage action above trust badges on mobile; Continue on the right, Back on the left; preserve these agreed controls and locations.
 - Homepage hero: center the mobile action horizontally; keep a 55% black overlay over the video on mobile and desktop, per the user's December 18 request. The overlay sits behind the text, badges and button.
+- Mobile hero action uses 16px text for readability, per the user's subsequent request to enlarge it; keep the label centered and allow wrapping on narrow phones.
 - Prototype forms/quiz do not send data; preserve honest demonstration messages.
 
 - Homepage content sections alternate #ffffff and #ebebed, per the user’s December 18 swatches. Begin with categories on white; treat desktop/mobile catalogues as one logical band. Cards use the opposing neutral. The final subscription block is an explicit exception: retain its original orange background, white text and charcoal button, per the user’s subsequent correction. Keep the media hero, dark footer and brand orange actions.
