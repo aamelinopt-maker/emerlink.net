@@ -25,7 +25,7 @@ Broadcast engineers and integration buyers; desktop evaluation, phone browsing a
 - Homepage action above trust badges on mobile; Continue on the right, Back on the left; preserve these agreed controls and locations.
 - Prototype forms/quiz do not send data; preserve honest demonstration messages.
 
-- Homepage section backgrounds alternate #ffffff and #ebebed, including the neutral subscription band, per the user’s December 18 swatches. Begin with categories on white; treat desktop/mobile catalogues as one logical band. Cards use the opposing neutral; retain the media hero, dark footer and brand orange actions.
+- Homepage content sections alternate #ffffff and #ebebed, per the user’s December 18 swatches. Begin with categories on white; treat desktop/mobile catalogues as one logical band. Cards use the opposing neutral. The final subscription block is an explicit exception: retain its original orange background, white text and charcoal button, per the user’s subsequent correction. Keep the media hero, dark footer and brand orange actions.
 
 ## Off limits
 - Navigation structure, business logic, analytics, new dependencies and changes to visual identity.
